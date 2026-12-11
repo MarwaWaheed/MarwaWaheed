@@ -18,10 +18,11 @@ I’m an Artificial Intelligence student building hands-on projects in data anal
 
 ## Featured Projects
 
-- [Stroke Prediction AI](https://github.com/MarwaWaheed/Stroke-Prediction-AI) — Compares classification models for stroke risk prediction and includes a Flask web application.
-- [Customer Data Analysis](https://github.com/MarwaWaheed/Customer-Data-Analysis) — Cleans customer records and explores customer demographics, subscriptions, and spending patterns.
-- [Egyptian Secondary Results Analysis](https://github.com/MarwaWaheed/Egyptian-Secondary-Results-Data-Analysis) — Analyzes student scores and status categories with Python visualizations.
-- [Data Cleaning Project](https://github.com/MarwaWaheed/Data-Cleaning-Project) — Prepares a sales transactions dataset for reliable analysis.
+- [NeuroGuard — Stroke Risk Prediction with Machine Learning](https://github.com/MarwaWaheed/Stroke-Prediction-AI) — Compares classification models for stroke risk prediction and includes a Flask web application.
+- [Customer Spending and Subscription Analysis](https://github.com/MarwaWaheed/Customer-Data-Analysis) — Cleans customer records and explores customer demographics, subscriptions, and spending patterns.
+- [Egyptian High School Exam Results Analysis](https://github.com/MarwaWaheed/Egyptian-Secondary-Results-Data-Analysis) — Analyzes student scores and status categories with Python visualizations.
+- [Sales Transactions Data Cleaning with Python](https://github.com/MarwaWaheed/Data-Cleaning-Project) — Prepares a sales transactions dataset for reliable analysis.
+- [Pneumonia Detection from Chest X-rays](https://github.com/MarwaWaheed/Pneumonia-Detection) — A bilingual educational web demo that classifies chest X-rays in the browser using TensorFlow Lite.
 
 ## Connect
 
