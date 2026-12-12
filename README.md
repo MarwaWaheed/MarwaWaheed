@@ -1,33 +1,40 @@
 <h1 align="center">Hi, I'm Marwa Waheed 👋</h1>
 
 <p align="center">
-  AI student at Horus University • Interested in data analysis, machine learning, and practical AI projects
+  AI student at Horus University • Machine learning, data analysis and interactive web demos
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marwa-waheed-33a249326"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## About
 
-I’m an Artificial Intelligence student building hands-on projects in data analysis and machine learning. I enjoy turning raw data into clear insights and exploring how AI can be applied to real-world problems.
+I'm an Artificial Intelligence student who likes building projects people can actually open and try. I train machine learning models, analyze real datasets, and turn the results into live, bilingual (English / Arabic) websites that explain what the model does and how well it works.
 
-## Skills & Tools
+## Featured projects
 
-- **Programming:** Python
-- **Data analysis:** Excel, Pandas, NumPy
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| **NeuroGuard: Stroke Risk Prediction** | Compares 8 classification models on an imbalanced stroke dataset with nested cross-validation and a tunable decision threshold. | Python, scikit-learn, Flask | [Live site](https://stroke-prediction-ai.vercel.app/) · [Code](https://github.com/MarwaWaheed/Stroke-Prediction-AI) |
+| **Pneumonia Detection from Chest X-rays** | Classifies chest X-rays right in the browser with a trained Keras model; uploaded images never leave the device. | TensorFlow / Keras, TensorFlow Lite, JavaScript | [Live site](https://pneumonia-detection-three.vercel.app/) · [Code](https://github.com/MarwaWaheed/Pneumonia-Detection) |
+| **PortNexus: Automated Container Terminal** | A simulated smart port where every operation is an algorithm problem, with two or more algorithms implemented, measured and compared for each. | C++, JavaScript, HTML, CSS | [Live site](https://portnexus-reio.vercel.app/) · [Code](https://github.com/MarwaWaheed/PortNexus) |
+
+### Data analysis
+
+- [Customer Spending and Subscription Analysis](https://github.com/MarwaWaheed/Customer-Data-Analysis): cleans customer records and explores demographics, subscriptions and spending patterns.
+- [Egyptian High School Exam Results Analysis](https://github.com/MarwaWaheed/Egyptian-Secondary-Results-Data-Analysis): analyzes student scores and status categories with Python visualizations.
+- [Sales Transactions Data Cleaning](https://github.com/MarwaWaheed/Sales-Data-Cleaning): prepares a sales transactions dataset for reliable analysis.
+
+## Skills & tools
+
+- **Languages:** Python, C++, JavaScript, HTML, CSS
+- **Machine learning:** scikit-learn, TensorFlow / Keras, TensorFlow Lite
+- **Data analysis:** Pandas, NumPy, Excel
 - **Visualization:** Matplotlib, Seaborn
-- **Machine learning:** scikit-learn
-- **Tools:** Jupyter Notebook, Git, VS Code
-
-## Featured Projects
-
-- [NeuroGuard — Stroke Risk Prediction with Machine Learning](https://github.com/MarwaWaheed/Stroke-Prediction-AI) — Compares classification models for stroke risk prediction and includes a Flask web application.
-- [Customer Spending and Subscription Analysis](https://github.com/MarwaWaheed/Customer-Data-Analysis) — Cleans customer records and explores customer demographics, subscriptions, and spending patterns.
-- [Egyptian High School Exam Results Analysis](https://github.com/MarwaWaheed/Egyptian-Secondary-Results-Data-Analysis) — Analyzes student scores and status categories with Python visualizations.
-- [Sales Transactions Data Cleaning with Python](https://github.com/MarwaWaheed/Sales-Data-Cleaning) — Prepares a sales transactions dataset for reliable analysis.
-- [Pneumonia Detection from Chest X-rays](https://github.com/MarwaWaheed/Pneumonia-Detection) — A bilingual educational web demo that classifies chest X-rays in the browser using TensorFlow Lite.
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/marwa-waheed-33a249326)
-- [GitHub](https://github.com/MarwaWaheed)
+- **Web & deployment:** Flask, Vercel
+- **Tools:** Jupyter Notebook, Git, GitHub, VS Code
 
 ---
-*Thanks for visiting my profile.*
+
+<p align="center"><i>Thanks for visiting my profile.</i></p>
